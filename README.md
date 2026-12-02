@@ -7,3 +7,5 @@ By entering, you agree that you acknowlege this and you're not a <s>clanker</s> 
 Any problems, issues, questions, etc. should be notified at <a href="mailto:contact@thearchiveroof.net">contact@thearchiveroof.net</a>
 
 This website is also not intended for mobile view.
+
+The music is not uploaded here for obvious reasons, file size.
