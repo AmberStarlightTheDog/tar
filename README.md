@@ -4,8 +4,8 @@ This website is NOT affiliated with DJ Spyroof nor does it claim to be, it's jus
 
 By entering, you agree that you acknowlege this and you're not a <s>clanker</s> robot.
 
-Any problems, issues, questions, etc. should be notified at <a href="mailto:contact@thearchiveroof.net">contact@thearchiveroof.net</a>
+Also yes, I am aware there's a current problem downloading singular songs, it will be fixed soon, be patient.
 
-This website is also not intended for mobile view.
+This website is also not intended for mobile view and outside of FireFox.
 
 The music is not uploaded here for obvious reasons, file size.
