@@ -4,8 +4,6 @@ This website is NOT affiliated with DJ Spyroof nor does it claim to be, it's jus
 
 By entering, you agree that you acknowlege this and you're not a <s>clanker</s> robot.
 
-Also yes, I am aware there's a current problem downloading singular songs, it will be fixed soon, be patient.
-
 This website is also not intended for mobile view and outside of FireFox.
 
 The music is not uploaded here for obvious reasons, file size.
